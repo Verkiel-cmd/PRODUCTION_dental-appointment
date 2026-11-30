@@ -4,9 +4,14 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "test": "jest"
+    "test": "jest",
+    "check": "node public/Scripts/check.js",
+    "lint": "eslint .",
+    "build": "node --check server.js"
   },
   "devDependencies": {
+    "eslint": "^10.16.0",
+    "globals": "^17.14.0",
     "jest": "^29.7.0"
   },
   "dependencies": {
