@@ -1,2 +1,4 @@
-const config = { API_URL: '' };   // same-origin; Netlify rewrites /api/*
+const config = { 
+    API_URL: 'https://dental-appointment-vozo.onrender.com' 
+};   // same-origin; Netlify rewrites /api/*
 export default config;
