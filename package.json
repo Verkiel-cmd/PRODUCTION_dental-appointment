@@ -26,5 +26,8 @@
     "google-auth-library": "^11.3.4",
     "jsonwebtoken": "^9.0.3",
     "mysql2": "^3.24.5"
+  },
+  "overrides": {
+    "mysql2": "$mysql2"
   }
 }
